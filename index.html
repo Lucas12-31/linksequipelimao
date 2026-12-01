@@ -1,44 +1,140 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meus Links Importantes</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equipe Limão</title>
+<meta name="description" content="Os melhores planos de saúde e corretores em uma só equipe!">
+<link rel="icon" href="pic.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #4cc17a;
+    --card: #17a862;
+    --card-dark: #0f7a47;
+    --text: #1f2a24;
+    --white: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: "Poppins", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 24px 16px 48px;
+  }
+  .page { max-width: 580px; margin: 0 auto; }
+
+  /* Cabeçalho */
+  .header {
+    background: linear-gradient(180deg, var(--card) 0%, var(--card) 70%, var(--bg) 100%);
+    border-radius: 24px 24px 0 0;
+    padding: 56px 24px 40px;
+    text-align: center;
+    color: var(--white);
+  }
+  .avatar {
+    width: 96px; height: 96px; border-radius: 50%;
+    border: 3px solid #fff; object-fit: cover;
+    background: #d9f5e4; display: block; margin: 0 auto 12px;
+    font-size: 52px; line-height: 90px;
+  }
+  h1 { margin: 0 0 8px; font-size: 1.3rem; font-weight: 600; }
+  .bio { margin: 0; font-size: .85rem; line-height: 1.6; opacity: .95; }
+  .bio a { color: inherit; text-decoration: none; font-weight: 500; }
+  .bio a:hover, .bio a:focus-visible { text-decoration: underline; }
+
+  /* Links */
+  .links { list-style: none; margin: -8px 0 0; padding: 0 0 0; display: grid; gap: 16px; }
+  .link {
+    display: flex; align-items: center; gap: 12px;
+    background: var(--white); color: var(--text);
+    border-radius: 999px; padding: 10px 20px 10px 10px;
+    min-height: 60px; text-decoration: none;
+    font-weight: 500; font-size: .95rem;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .link:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,.15); }
+  .link:focus-visible { outline: 3px solid var(--card-dark); outline-offset: 3px; }
+  .icon {
+    width: 40px; height: 40px; border-radius: 50%; flex: none;
+    background: #e8f6ee; object-fit: contain; padding: 6px;
+    display: grid; place-items: center; font-weight: 600; color: var(--card-dark);
+  }
+  .label { flex: 1; text-align: center; padding-right: 40px; }
+
+  footer { margin-top: 32px; text-align: center; font-size: .75rem; color: rgba(255,255,255,.9); }
+
+  @media (prefers-reduced-motion: reduce) { .link { transition: none; } }
+</style>
 </head>
 <body>
+<main class="page">
+  <header class="header">
+    <!-- O arquivo pic.png precisa estar na mesma pasta do index.html -->
+    <img class="avatar" src="pic.png" alt="Logo da Equipe Limão">
+    <h1>Equipe Limão</h1>
+    <p class="bio">
+      Os melhores planos de saúde e corretores em uma só equipe!<br>
+      📱 Whatsapp:
+      <a href="https://wa.me/5521970085548">+55 21 97008-5548</a> /
+      <a href="https://wa.me/5521994406673">+55 21 99440-6673</a>
+    </p>
+  </header>
 
-    <div class="container">
-        <img src="pic.png" alt="Foto de Perfil" class="profile-pic">
-        
-        <h1>Equipe Limão</h1>
-        <p>@equipe.limao</p>
+  <ul class="links" id="links"></ul>
 
-    <div class="links">
-        <a href="https://app.paineldocorretor.com.br/?hash=PanKbv" target="_blank" class="link-item">
-            <img src="https://casadenegocioseseguros.com.br/imagens/cdn-logo-2023.png" alt="Logo SisWeb" class="btn-logo">
-            <span class="btn-text">SisWeb - GPS</span>
-        </a>
-        <a href="https://app.simuladoronline.com/login/" target="_blank" class="link-item">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc3fhzDH9Sf8U6BY4bKyh6apAHBMU8Dyy2vA&s" alt="Logo Simulador" class="btn-logo">
-            <span class="btn-text">Simulador Online</span>
-        </a>
-        <a href="https://vendas.supermed.com.br/login" target="_blank" class="link-item">
-            <img src="https://yt3.googleusercontent.com/ytc/AIdro_lbKNqutjqdc1GQV9k5ocK1KzHY380TOz_OH5X4tmETwg=s900-c-k-c0x00ffffff-no-rj" alt="Logo Supermed" class="btn-logo">
-            <span class="btn-text">Supermed</span>
-        </a>
-        <a href="https://vendadigital.medsenior.com.br/" target="_blank" class="link-item">
-            <img src="https://www.seu-convenio.com/_next/image?url=%2Fimages%2Foperadoras%2F335614-v.png&w=256&q=75" alt="Logo MedSenior" class="btn-logo">
-            <span class="btn-text">MedSênior PF</span>
-        </a>
-                
-    </div>
-        
-        <footer>
-            <p>Boas Vendas!</p>
-        </footer>
-    </div>
+  <footer>© Equipe Limão</footer>
+</main>
 
+<script>
+  // ============================================================
+  // EDITE AQUI: cada linha é um botão da página.
+  // title = texto do botão | url = endereço do link
+  // icon (opcional) = arquivo de imagem, ex: "img/unimed.png".
+  // Sem icon, a página busca o ícone do próprio site automaticamente.
+  // ============================================================
+  const LINKS = [
+    { title: "SisWeb - GPS",              url: "https://exemplo.com/sisweb" },
+    { title: "Login :: Simulador Online", url: "https://exemplo.com/simulador" },
+    { title: "Unimed Ferj",               url: "https://exemplo.com/unimed" },
+    { title: "MedSênior - Corretores web", url: "https://exemplo.com/medsenior" },
+  ];
+
+  const list = document.getElementById("links");
+
+  LINKS.forEach(({ title, url, icon }) => {
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.className = "link";
+    a.href = url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+
+    const img = document.createElement("img");
+    img.className = "icon";
+    img.alt = "";
+    let host = "";
+    try { host = new URL(url).hostname; } catch (e) {}
+    img.src = icon || "https://www.google.com/s2/favicons?domain=" + host + "&sz=64";
+    img.onerror = () => {
+      const fallback = document.createElement("span");
+      fallback.className = "icon";
+      fallback.textContent = title.charAt(0).toUpperCase();
+      img.replaceWith(fallback);
+    };
+
+    const label = document.createElement("span");
+    label.className = "label";
+    label.textContent = title;
+
+    a.append(img, label);
+    li.append(a);
+    list.append(li);
+  });
+</script>
 </body>
 </html>
